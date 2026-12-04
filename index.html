@@ -253,6 +253,64 @@
       color: var(--text-sub);
       margin-top: 28px;
     }
+    /* 営業日カレンダー */
+.calendar-box {
+  margin: 12px 0 18px;
+  background: #fff;
+  border: 1px solid #eadfd8;
+  border-radius: 10px;
+  padding: 12px;
+}
+.calendar-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  color: #3a2e28;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+.cal-head {
+  font-weight: bold;
+  padding: 4px 0;
+  color: #6b5b53;
+}
+.cal-head.sun { color: #b94032; }
+.cal-head.sat { color: #3b6ea5; }
+.cal-day {
+  padding: 6px 0;
+  border-radius: 6px;
+  background: #faf6f2;
+  color: #3a2e28;
+}
+.cal-day.empty {
+  background: transparent;
+}
+.cal-day.closed {
+  background: #b94032;
+  color: #fff;
+  font-weight: bold;
+}
+.calendar-note {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  text-align: right;
+  color: #3a2e28;
+}
+.calendar-note span {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  background: #b94032;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-right: 4px;
+}
   </style>
 </head>
 <body>
@@ -319,6 +377,59 @@
         <li><strong>お車でご来店のお客様：</strong>近隣パーキングをご利用くださいませ。路上駐車はお控えください。</li>
         <li><strong>休み明けのご予約：</strong>メールにて承ります。</li>
         <li><strong>クーポン・ポイント利用時：</strong>お支払いは現金のみの扱いとなります。ご留意くださいませ。</li>
+        <div class="calendar-box">
+  <div class="calendar-title">2026年12月 営業日カレンダー</div>
+  <div class="calendar-grid">
+    <div class="cal-head sun">日</div>
+    <div class="cal-head">月</div>
+    <div class="cal-head">火</div>
+    <div class="cal-head">水</div>
+    <div class="cal-head">木</div>
+    <div class="cal-head">金</div>
+    <div class="cal-head sat">土</div>
+
+    <div class="cal-day empty"></div>
+    <div class="cal-day empty"></div>
+    <div class="cal-day">1</div>
+    <div class="cal-day closed">2</div>
+    <div class="cal-day">3</div>
+    <div class="cal-day">4</div>
+    <div class="cal-day">5</div>
+
+    <div class="cal-day">6</div>
+    <div class="cal-day">7</div>
+    <div class="cal-day">8</div>
+    <div class="cal-day closed">9</div>
+    <div class="cal-day">10</div>
+    <div class="cal-day">11</div>
+    <div class="cal-day">12</div>
+
+    <div class="cal-day">13</div>
+    <div class="cal-day">14</div>
+    <div class="cal-day closed">15</div>
+    <div class="cal-day closed">16</div>
+    <div class="cal-day">17</div>
+    <div class="cal-day">18</div>
+    <div class="cal-day">19</div>
+
+    <div class="cal-day">20</div>
+    <div class="cal-day">21</div>
+    <div class="cal-day">22</div>
+    <div class="cal-day">23</div>
+    <div class="cal-day">24</div>
+    <div class="cal-day">25</div>
+    <div class="cal-day closed">26</div>
+
+    <div class="cal-day">27</div>
+    <div class="cal-day">28</div>
+    <div class="cal-day">29</div>
+    <div class="cal-day">30</div>
+    <div class="cal-day">31</div>
+    <div class="cal-day empty"></div>
+    <div class="cal-day empty"></div>
+  </div>
+  <div class="calendar-note"><span></span>お休み（2・9・15・16・26日）</div>
+</div>
       </ul>
     </section>
 
