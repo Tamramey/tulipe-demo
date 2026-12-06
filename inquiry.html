@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ｜創作欧菓子 プラス・チュリップ</title>
+  <style>
+    :root {
+      --bg-page: #fbf8f3;
+      --bg-card: #ffffff;
+      --bg-accent: #f4efe7;
+      --text-main: #2e2621;
+      --text-sub: #635850;
+      --accent-main: #b84a39;
+      --border-soft: #e8dfd3;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+    }
+    .site-header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 14px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .shop-name {
+      text-decoration: none;
+      color: var(--text-main);
+    }
+    .shop-sub {
+      font-size: 11px;
+      color: var(--text-sub);
+      display: block;
+    }
+    .shop-title {
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .header-btn {
+      background-color: var(--accent-main);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+      padding: 8px 14px;
+      border-radius: 6px;
+    }
+    .container {
+      width: 100%;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 32px 16px 48px;
+      text-align: center;
+    }
+    .page-title-en {
+      font-size: 26px;
+      letter-spacing: 0.12em;
+      color: var(--accent-main);
+      margin: 0;
+      font-weight: normal;
+    }
+    .page-title-ja {
+      font-size: 13px;
+      color: var(--text-sub);
+      margin: 4px 0 28px;
+    }
+    .lead-text {
+      font-size: 15px;
+      margin-bottom: 32px;
+    }
+    .contact-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 28px 20px;
+      margin-bottom: 32px;
+    }
+    .contact-box-note {
+      font-size: 14px;
+      margin: 0 0 16px;
+    }
+    .box-shop-name {
+      font-size: 17px;
+      font-weight: bold;
+      color: var(--accent-main);
+      margin: 0 0 4px;
+    }
+    .box-shop-kana {
+      font-size: 11px;
+      color: var(--text-sub);
+      margin: 0 0 16px;
+    }
+    .tel-number {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 0 0 6px;
+    }
+    .tel-number a {
+      color: var(--text-main);
+      text-decoration: none;
+    }
+    .open-hours {
+      font-size: 14px;
+      color: var(--text-sub);
+      margin: 0;
+    }
+    .back-btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-sub);
+      padding: 24px 16px 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="shop-name">
+        <span class="shop-sub">松戸市八ヶ崎の創作欧菓子</span>
+        <span class="shop-title">プラス・チュリップ</span>
+      </a>
+      <a href="tel:0473460281" class="header-btn">電話予約</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title-en">INQUIRY</h1>
+    <p class="page-title-ja">お問い合わせ</p>
+
+    <p class="lead-text">
+      お問い合わせ・ケーキのご予約は、お電話かファックスにてお伺い致しております。<br>
+      ただいまE-mailやSNSでの受付は致しておりません。ご了承くださいませ。
+    </p>
+
+    <div class="contact-box">
+      <p class="contact-box-note">
+        ご予約・お取り置きにつきましては<br>
+        こちらにご連絡ください。
+      </p>
+      <p class="box-shop-name">創作欧菓子 プラス・チュリップ</p>
+      <p class="box-shop-kana">ソウサクオウガシ プラス・チュリップ</p>
+      <p class="tel-number">お電話・FAX：<a href="tel:0473460281">047-346-0281</a></p>
+      <p class="open-hours">受付時間：AM10:00〜PM7:00（定休日：〇〇）</p>
+    </div>
+
+    <a href="index.html" class="back-btn">トップページへ戻る</a>
+  </main>
+
+  <footer>
+    <p>TEL / FAX : 047-346-0281</p>
+    <p>Copyright (c) All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
